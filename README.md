@@ -7,6 +7,10 @@
 ![Research](https://img.shields.io/badge/Research-Photoelectrochemistry-green)
 ![Optical Modelling](https://img.shields.io/badge/Optical%20Modelling-TMM-orange)
 
+<p align="center">
+  <img src="assets/graphical_abstract.png" width="90%">
+</p>
+
 ## Project Overview
 
 This repository contains my Master's thesis and the computational tools developed during my research at **imec**, as part of my MSc in Nanoscience, Nanotechnology and Nanoengineering at **KU Leuven**.
