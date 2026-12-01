@@ -48,6 +48,12 @@ Experimental characterization was combined with numerical modelling and scientif
 
 **[Explore the TMM model](./Etalon_TMM)**
 
+<p align="center">
+  <img src="assets/thin-film and etalon.png" width="45%">
+  <img src="assets/TMM_and_Experimental_data.png" width="45%">
+
+</p>
+
 Numerical modelling of the optical response of multilayer thin-film structures using the Transfer Matrix Method.
 
 The model was developed to support the interpretation of experimental reflectance spectra and investigate the influence of material properties on optical interference.
