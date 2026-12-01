@@ -8,7 +8,7 @@
 ![Optical Modelling](https://img.shields.io/badge/Optical%20Modelling-TMM-orange)
 
 <p align="center">
-  <img src="assets/graphical_abstract.png" width="90%">
+  <img src="assets/graphical_abstract.png" width="80%">
 </p>
 
 ## Project Overview
@@ -49,8 +49,8 @@ Experimental characterization was combined with numerical modelling and scientif
 **[Explore the TMM model](./Etalon_TMM)**
 
 <p align="center">
-  <img src="assets/thin-film and etalon.png" width="30%">
-  <img src="assets/TMM_and_Experimental_data.png" width="30%">
+  <img src="assets/thin-film and etalon.png" width="20%">
+  <img src="assets/TMM_and_Experimental_data.png" width="50%">
 
 </p>
 
